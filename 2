@@ -1,0 +1,27 @@
+local KeySystem = loadstring(game:HttpGet("https://raw.githubusercontent.com/OopssSorry/LuaU-Free-Key-System-UI/main/source.lua"))()
+local KeyValid = false
+
+local response = KeySystem:Init({
+    Debug=false,
+    Title="AnimeWare Loader | Key System",
+    Description=nil,
+    Link="https://direct-link.net/3189014/XUSPooskmd6w",
+    Discord="https://discord.gg/pSfYWgHKaY",
+    SaveKey=false,
+    Verify=function(key)
+        if key=="AOL9S3GQP5RAL9LPWER" then
+            KeyValid=true
+            return true
+        else
+            return false
+        end
+    end,
+    GuiParent = game.CoreGui,
+})
+
+if response and KeyValid then
+    -- Eğer key doğrulandıysa, ikinci script'i yükle
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/andresslow/1/refs/heads/main/29"))()
+else
+    warn("WRONG KEY BRONIDE!")
+end
